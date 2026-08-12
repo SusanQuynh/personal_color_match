@@ -1,6 +1,6 @@
-# Back Process Pipeline
+# Project Pipeline
 
-This folder contains the backend data pipeline for collecting, cleaning, and classifying makeup product shade data for the personal color project. The scripts work together to scrape Ulta product pages, normalize product metadata, estimate swatch colors, and write validated records into Oracle database tables.
+This project contains the backend data pipeline for collecting, cleaning, and classifying makeup product shade data for the personal color project. The scripts work together to scrape Ulta product pages, normalize product metadata, estimate swatch colors, and write validated records into Oracle database tables.
 
 ## Overview
 
@@ -201,4 +201,4 @@ The exact environment is project-specific and is most likely managed through a c
 
 ## Summary
 
-The `back_process` directory is the data-engine part of the personal color project. It transforms raw Ulta catalog data into a cleaned and categorized product dataset suitable for personal color matching and database storage. The scripts are designed to be run in sequence, with `main.py` as the main orchestration entry point.
+This resporitpry is the data-engine part of the personal color project. It transforms raw Ulta catalog data into a cleaned and categorized product dataset suitable for personal color matching and database storage. The scripts are designed to be run in sequence, with `main.py` as the main orchestration entry point.
